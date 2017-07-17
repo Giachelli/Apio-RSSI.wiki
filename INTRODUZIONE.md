@@ -1,4 +1,4 @@
-![](/Users/Giacomo/desktop/getaway.png)
+![myGetaway](/Users/Giacomo/desktop/getaway.png)
 # Introduzione:
 Apio Rssi è un progetto che sfrutta la tecnologia Apio per il calcolo del Rssi.
  # Cosa è Apio:
