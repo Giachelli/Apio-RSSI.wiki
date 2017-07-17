@@ -1,3 +1,4 @@
+![](/Users/Giacomo/desktop/getaway.png)
 # Introduzione:
 Apio Rssi è un progetto che sfrutta la tecnologia Apio per il calcolo del Rssi.
  # Cosa è Apio:
@@ -14,7 +15,7 @@ Per realizzare il mio progetto ho utilizzato alcuni prodotti hardware che è pos
 Apio Gateway
 Apio Getaway realizza una rete centralizzata, grazie alla versione locale di ApioOS, dove sono installati i vari driver che permettono la comunicazione con svariati dispositivi EnOcean, Zwave e Apio.
 E’ stato creato per superare i limiti imposti dal gran numero di protocolli perché riesce a centralizzare le informazioni di diversi dispositivi e fare delle automazioni attraverso una comunicazione multi-protocollo.
-
+![](/Users/Giacomo/desktop/getaway.png)
  
 Apio Dongle
 Apio Dongle  è un microcontrollore progettato per essere il coordinatore di una rete Apio Mesh. Viene consegnato come un dongle USB con il firmware pre-installato che permette la creazione, il controllo e il mantenimento della rete.
